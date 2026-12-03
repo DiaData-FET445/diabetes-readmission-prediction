@@ -1,0 +1,7 @@
+diabetic_data.csv
+IDS_mapping.csv
+outputs/clean_data_with_split.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
