@@ -1,0 +1,5 @@
+Model,CV ROC-AUC,En iyi parametreler
+Lojistik Regresyon,0.662,{'C': np.float64(0.0315)}
+Karar Ağacı,0.6507,"{'criterion': 'gini', 'max_depth': 6, 'min_samples_leaf': 368}"
+Random Forest,0.6663,"{'max_depth': 14, 'max_features': 'sqrt', 'min_samples_leaf': 15}"
+XGBoost,0.6704,"{'colsample_bytree': np.float64(0.7229), 'learning_rate': np.float64(0.0135), 'max_depth': 5, 'min_child_weight': 8, 'n_estimators': 572, 'subsample': np.float64(0.8404)}"

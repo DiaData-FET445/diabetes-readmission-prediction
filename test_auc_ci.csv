@@ -1,0 +1,5 @@
+,ROC-AUC,%95 GA alt,%95 GA üst
+Lojistik Regresyon,0.662,0.65,0.674
+Karar Ağacı,0.654,0.641,0.667
+Random Forest,0.672,0.66,0.684
+XGBoost,0.674,0.662,0.686
