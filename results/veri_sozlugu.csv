@@ -1,0 +1,56 @@
+Değişken,Açıklama,Tür,Birim / kategoriler,Eksik % (eğitim),Rol
+encounter_id,Yatışın benzersiz kimliği,kimlik,"79,473 tekil değer",0.0,kimlik (dışarıda)
+patient_nbr,Hastanın benzersiz kimliği,kimlik,"55,952 tekil değer",0.0,kimlik (yalnızca gruplu bölme için)
+race,Irk,kategorik,"Caucasian, AfricanAmerican, Hispanic, Other, Asian",2.25,öznitelik
+gender,Cinsiyet,kategorik,"Female, Male, Unknown/Invalid",0.0,öznitelik
+age,Yaş aralığı (10 yıllık),sıralı,"[70-80), [60-70), [50-60), [80-90), [40-50), [30-40) …",0.0,öznitelik
+weight,Vücut ağırlığı aralığı (lb),sıralı,"[75-100), [50-75), [100-125), [125-150), [25-50), [0-25) …",96.88,dışarıda (eksik > %30)
+admission_type_id,"Yatış türü kodu (ör. 1 = acil, 3 = planlı)",kategorik (kod),"1, 3, 2, 6, 5, 8 …",0.0,öznitelik
+discharge_disposition_id,"Taburculuk sonrası yönlendirme kodu (ör. 1 = eve, 22 = rehabilitasyon)",kategorik (kod),"1, 3, 6, 18, 2, 22 …",0.0,öznitelik
+admission_source_id,"Başvuru kaynağı kodu (ör. 7 = acil servis, 1 = hekim sevki)",kategorik (kod),"7, 1, 17, 4, 6, 2 …",0.0,öznitelik
+time_in_hospital,Hastanede kalış süresi,sayısal,1–14 gün,0.0,öznitelik
+payer_code,Ödeme kurumu kodu,kategorik,"MC, HM, SP, BC, MD, CP …",39.72,dışarıda (eksik > %30)
+medical_specialty,Yatıran hekimin uzmanlık alanı,kategorik,"InternalMedicine, Emergency/Trauma, Family/GeneralPractice, Cardiology, Surgery-General, Nephrology …",49.05,dışarıda (eksik > %30)
+num_lab_procedures,Yatış süresince yapılan laboratuvar testi sayısı,sayısal,1–132 adet,0.0,öznitelik
+num_procedures,Laboratuvar dışı işlem sayısı,sayısal,0–6 adet,0.0,öznitelik
+num_medications,Yatış süresince verilen farklı ilaç sayısı,sayısal,1–81 adet,0.0,öznitelik
+number_outpatient,Önceki yıl ayakta başvuru sayısı,sayısal,0–42 başvuru,0.0,öznitelik
+number_emergency,Önceki yıl acil servis başvurusu sayısı,sayısal,0–76 başvuru,0.0,öznitelik
+number_inpatient,Önceki yıl yatarak tedavi sayısı,sayısal,0–21 yatış,0.0,öznitelik
+diag_1,Birincil tanı (ICD-9 kodu),kategorik,694 ICD-9 kodu → 9 hastalık grubu,0.02,öznitelik
+diag_2,İkincil tanı (ICD-9 kodu),kategorik,719 ICD-9 kodu → 9 hastalık grubu,0.36,öznitelik
+diag_3,Ek ikincil tanı (ICD-9 kodu),kategorik,761 ICD-9 kodu → 9 hastalık grubu,1.44,öznitelik
+number_diagnoses,Sisteme girilen tanı sayısı,sayısal,1–16 adet,0.0,öznitelik
+max_glu_serum,Glukoz serum testi sonucu,sıralı,"None, Norm, >200, >300",0.0,öznitelik
+A1Cresult,HbA1c testi sonucu,sıralı,"None, >8, Norm, >7",0.0,öznitelik
+metformin,metformin ilacının doz durumu,kategorik,"No, Steady, Up, Down",0.0,öznitelik
+repaglinide,repaglinide ilacının doz durumu,kategorik,"No, Steady, Up, Down",0.0,öznitelik
+nateglinide,nateglinide ilacının doz durumu,kategorik,"No, Steady, Up, Down",0.0,öznitelik
+chlorpropamide,chlorpropamide ilacının doz durumu,kategorik,"No, Steady, Up, Down",0.0,öznitelik
+glimepiride,glimepiride ilacının doz durumu,kategorik,"No, Steady, Up, Down",0.0,öznitelik
+acetohexamide,acetohexamide ilacının doz durumu,kategorik,"No, Steady",0.0,öznitelik
+glipizide,glipizide ilacının doz durumu,kategorik,"No, Steady, Up, Down",0.0,öznitelik
+glyburide,glyburide ilacının doz durumu,kategorik,"No, Steady, Up, Down",0.0,öznitelik
+tolbutamide,tolbutamide ilacının doz durumu,kategorik,"No, Steady",0.0,öznitelik
+pioglitazone,pioglitazone ilacının doz durumu,kategorik,"No, Steady, Up, Down",0.0,öznitelik
+rosiglitazone,rosiglitazone ilacının doz durumu,kategorik,"No, Steady, Up, Down",0.0,öznitelik
+acarbose,acarbose ilacının doz durumu,kategorik,"No, Steady, Up, Down",0.0,öznitelik
+miglitol,miglitol ilacının doz durumu,kategorik,"No, Steady, Down, Up",0.0,öznitelik
+troglitazone,troglitazone ilacının doz durumu,kategorik,"No, Steady",0.0,öznitelik
+tolazamide,tolazamide ilacının doz durumu,kategorik,"No, Steady, Up",0.0,öznitelik
+examide,examide ilacının doz durumu,kategorik,No,0.0,dışarıda (eğitimde sabit)
+citoglipton,citoglipton ilacının doz durumu,kategorik,No,0.0,dışarıda (eğitimde sabit)
+insulin,insulin ilacının doz durumu,kategorik,"No, Steady, Down, Up",0.0,öznitelik
+glyburide-metformin,glyburide-metformin ilacının doz durumu,kategorik,"No, Steady, Down, Up",0.0,öznitelik
+glipizide-metformin,glipizide-metformin ilacının doz durumu,kategorik,"No, Steady",0.0,öznitelik
+glimepiride-pioglitazone,glimepiride-pioglitazone ilacının doz durumu,kategorik,No,0.0,dışarıda (eğitimde sabit)
+metformin-rosiglitazone,metformin-rosiglitazone ilacının doz durumu,kategorik,"No, Steady",0.0,öznitelik
+metformin-pioglitazone,metformin-pioglitazone ilacının doz durumu,kategorik,"No, Steady",0.0,öznitelik
+change,Diyabet ilaçlarında değişiklik yapıldı mı,ikili,"No, Ch",0.0,öznitelik
+diabetesMed,Diyabet ilacı reçete edildi mi,ikili,"Yes, No",0.0,öznitelik
+readmitted,Taburculuk sonrası tekrar yatış,kategorik,"NO, >30, <30",0.0,hedef (ikili: <30 → 1)
+service_use,Türetilmiş: outpatient + emergency + inpatient,sayısal,0.00–80.00,0.0,öznitelik (türetilmiş)
+n_meds_used,Türetilmiş: Reçete edilen diyabet ilacı sayısı,sayısal,0.00–6.00,0.0,öznitelik (türetilmiş)
+n_med_changes,Türetilmiş: Dozu artırılan/azaltılan ilaç sayısı,sayısal,0.00–4.00,0.0,öznitelik (türetilmiş)
+meds_per_day,Türetilmiş: num_medications / time_in_hospital,sayısal,0.08–42.00,0.0,öznitelik (türetilmiş)
+diabetes_any_diag,Türetilmiş: 3 tanıdan biri diyabet mi (0/1),sayısal,0.00–1.00,0.0,öznitelik (türetilmiş)

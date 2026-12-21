@@ -1,0 +1,5 @@
+Model,En iyi ÇD ROC-AUC (3 kat),En iyi parametreler,Süre (sn)
+Lojistik Regresyon,0.6625,{'C': np.float64(0.0315)},62
+Naive Bayes,0.6425,{'var_smoothing': np.float64(0.0248)},34
+XGBoost,0.67,"{'colsample_bytree': np.float64(0.8087), 'learning_rate': np.float64(0.0625), 'max_depth': 3, 'min_child_weight': 9, 'n_estimators': 198, 'subsample': np.float64(0.8099)}",82
+AdaBoost,0.664,"{'estimator__max_depth': 3, 'learning_rate': np.float64(0.6697), 'n_estimators': 149}",454

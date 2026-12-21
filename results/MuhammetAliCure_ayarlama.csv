@@ -1,0 +1,5 @@
+Model,En iyi ÇD ROC-AUC (3 kat),En iyi parametreler,Süre (sn)
+Karar Ağacı,0.6549,"{'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 234}",48
+k-NN,0.6394,"{'n_neighbors': 225, 'weights': 'uniform'}",59
+Random Forest,0.6692,"{'max_depth': 14, 'max_features': 0.2, 'min_samples_leaf': 15}",113
+Extra Trees,0.669,"{'max_depth': 14, 'max_features': 0.3, 'min_samples_leaf': 15}",176
