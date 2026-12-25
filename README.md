@@ -11,7 +11,7 @@
 
 - **Rapor:** `TimurBatyrkul_22040101173_DiaData_FET445_ProjectReport.pdf` *(eklenecek)*
 - **Sunum:** `DiaData_FET445_Presentation.pptx`
-- **Sunum videosu:** `DiaData_FET445_Presentation.mp4` (9 dk 37 sn) · YouTube: *(bağlantı eklenecek)*
+- **Sunum videosu:** `DiaData_FET445_Presentation.mp4` (9 dk 37 sn) · YouTube: https://youtu.be/uJAqQJkfiao
 
 ## Veri seti
 
