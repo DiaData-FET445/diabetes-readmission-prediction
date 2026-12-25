@@ -65,5 +65,3 @@ jupyter notebook
 ## Yeniden üretilebilirlik
 
 Sabit tohum değeri (`RANDOM_STATE = 42`), depoda saklanan bölme dosyası ve göreli veri yolları kullanılır. Notebook'lar baştan sona hatasız çalışır.
-
-Kod geliştirmede yapay zeka asistanından (Claude) yararlanılmıştır.
