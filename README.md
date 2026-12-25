@@ -10,7 +10,8 @@
 | Muhammet Ali Cure | 23040101006 | Filtre: ANOVA F | Dummy · Karar Ağacı · k-NN · Random Forest · Extra Trees |
 
 - **Rapor:** `TimurBatyrkul_22040101173_DiaData_FET445_ProjectReport.pdf` *(eklenecek)*
-- **Sunum videosu (YouTube):** *(bağlantı eklenecek)* · `…_FET445_Presentation.mp4`
+- **Sunum:** `DiaData_FET445_Presentation.pptx`
+- **Sunum videosu:** `DiaData_FET445_Presentation.mp4` (9 dk 37 sn) · YouTube: *(bağlantı eklenecek)*
 
 ## Veri seti
 
